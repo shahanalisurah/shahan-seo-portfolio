@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shahan-seo.is-a.dev/sitemap.xml
